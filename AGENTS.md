@@ -53,7 +53,7 @@ spec  →  review  →  write  →  review  →  fix  →  merge
          claude                claude
 ```
 
-- **Codex 5.5 is the PR review step.** It catches P1/P2 issues Opus misses. Make
+- **Codex is the PR review step.** It catches P1/P2 issues Opus misses. Make
   the obviously-needed fixes, then let Codex review. Don't spawn heavy Opus review
   fleets (duplicates the gate) and **don't merge out from under Codex** unless told
   to land. Be explicit about which model produced a finding.
@@ -295,6 +295,4 @@ Beyond `check.sh` (can't be automated here):
   logic-checked, not that it confirmed the UI on a device.
 - Forced alignment against real audio needs the operator's machine (aeneas or torch
   installed) — by definition untested in-session; say so.
-</content>
-
-Phase3C source progress: run `python3 tools/run_node_tests.py tests/test_progress.mjs` with zero skips as part of the canonical local gate.
+- Phase3C source progress: run `python3 tools/run_node_tests.py tests/test_progress.mjs` with zero skips as part of the canonical local gate.
